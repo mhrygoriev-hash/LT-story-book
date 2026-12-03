@@ -1,0 +1,420 @@
+/* Сгенерировано scripts/build_tokens.py из Figma «UI | 🪀 AllRight». Не редактируйте вручную. */
+/* В Variables один режим (Mode 1) — тема одна, всё в :root. */
+:root {
+  /* 🔸 Primitives */
+
+  /* Color */
+  --color-neutral-0: #ffffff;
+  --color-purple-50: #f8ebf8;
+  --color-purple-100: #d7ccd7;
+  --color-purple-200: #af99b0;
+  --color-purple-300: #9f7b9f;
+  --color-purple-400: #876688;
+  --color-purple-500: #5f3360;
+  --color-purple-600: #370038;
+  --color-purple-700: #2e002f;
+  --color-purple-800: #260027;
+  --color-purple-900: #1e001e;
+
+  /* Spacing */
+  --space-0: 0px;
+  --space-px: 1px;
+  --space-0-5: 2px;
+  --space-1: 4px;
+  --space-1-5: 6px;
+  --space-2: 8px;
+  --space-2-5: 10px;
+  --space-3: 12px;
+  --space-3-5: 14px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-7: 28px;
+  --space-8: 32px;
+  --space-9: 36px;
+  --space-10: 40px;
+  --space-11: 44px;
+  --space-12: 48px;
+  --space-14: 56px;
+  --space-16: 60px;
+  --space-20: 80px;
+  --space-24: 96px;
+  --space-28: 112px;
+  --space-32: 128px;
+  --space-36: 144px;
+  --space-40: 160px;
+
+  /* Color */
+  --color-orange-50: #fff2cc;
+  --color-orange-100: #ffebcc;
+  --color-orange-200: #ffd699;
+  --color-orange-300: #ffc266;
+  --color-orange-400: #ffad33;
+  --color-orange-500: #ff9900;
+  --color-orange-600: #cc7a00;
+  --color-orange-700: #995c00;
+  --color-orange-800: #7a4800;
+  --color-orange-900: #5a3400;
+  --color-neutral-50: #f9f9fa;
+  --color-neutral-100: #f3f3f4;
+  --color-neutral-200: #e7e8e9;
+  --color-neutral-300: #cfd1d4;
+  --color-neutral-400: #9fa3a9;
+  --color-neutral-500: #6f757e;
+  --color-neutral-600: #3f4753;
+  --color-neutral-700: #27303e;
+  --color-neutral-800: #0f1928;
+  --color-neutral-900: #060d18;
+  --color-neutral-950: #111111;
+  --color-blue-50: #e8ecff;
+  --color-green-light-50: #f2f9f2;
+  --color-green-dark-50: #e2f1e1;
+  --color-green-dark-100: #d4efdf;
+  --color-green-dark-200: #a9dfbf;
+  --color-green-dark-300: #7dcea0;
+  --color-green-dark-400: #52be80;
+  --color-green-dark-500: #27ae60;
+  --color-green-dark-600: #1f8b4d;
+  --color-green-dark-700: #17683a;
+  --color-green-dark-800: #14552f;
+  --color-green-dark-900: #113c24;
+  --color-green-light-100: #def9d9;
+  --color-green-light-200: #bdf4b3;
+  --color-green-light-300: #9bee8d;
+  --color-green-light-400: #7ae967;
+  --color-green-light-500: #59e341;
+  --color-green-light-600: #47b634;
+  --color-green-light-700: #358827;
+  --color-green-light-800: #2c701f;
+  --color-green-light-900: #1f5917;
+  --color-blue-100: #d4daff;
+  --color-blue-200: #a9b6ff;
+  --color-blue-300: #7f91ff;
+  --color-blue-400: #546dff;
+  --color-blue-500: #2948ff;
+  --color-blue-600: #213acc;
+  --color-blue-700: #192b99;
+  --color-blue-800: #14217a;
+  --color-blue-900: #0f175c;
+  --color-violet-50: #f1ebff;
+  --color-violet-100: #ebe4ff;
+  --color-violet-200: #d8caff;
+  --color-violet-300: #c4afff;
+  --color-violet-400: #b195ff;
+  --color-violet-500: #9d7aff;
+  --color-violet-600: #7e62cc;
+  --color-violet-700: #5e4999;
+  --color-violet-800: #4d3e80;
+  --color-violet-900: #3c3267;
+  --color-pink-50: #f9e0e6;
+  --color-pink-100: #f5d5df;
+  --color-pink-200: #ebaabf;
+  --color-pink-300: #e0809e;
+  --color-pink-400: #d6557e;
+  --color-pink-500: #cc2b5e;
+  --color-pink-600: #a3224b;
+  --color-pink-700: #7a1a38;
+  --color-pink-800: #64132d;
+  --color-pink-900: #4f0d23;
+  --color-yellow-50: #fffded;
+  --color-yellow-100: #fffbd7;
+  --color-yellow-200: #fff7af;
+  --color-yellow-300: #fff388;
+  --color-yellow-400: #ffef60;
+  --color-yellow-500: #ffeb38;
+  --color-yellow-600: #ccbc2d;
+  --color-yellow-700: #998d22;
+  --color-yellow-800: #7a6e1a;
+  --color-yellow-900: #5c4f12;
+  --color-red-50: #ffecdb;
+  --color-transparent-light-50: #ffffff0d;
+  --color-transparent-light-100: #ffffff1a;
+  --color-transparent-light-200: #ffffff33;
+  --color-transparent-light-300: #ffffff4d;
+  --color-transparent-light-400: #ffffff66;
+  --color-transparent-light-500: #ffffff80;
+  --color-transparent-light-600: #ffffff99;
+  --color-transparent-light-700: #ffffffb2;
+  --color-transparent-light-800: #ffffffcc;
+  --color-transparent-light-900: #ffffffe5;
+  --color-transparent-light-950: #fffffff2;
+  --color-transparent-dark-50: #1111110d;
+  --color-transparent-dark-100: #1111111a;
+  --color-transparent-dark-200: #11111133;
+  --color-transparent-dark-300: #1111114d;
+  --color-transparent-dark-400: #11111166;
+  --color-transparent-dark-500: #11111180;
+  --color-transparent-dark-600: #11111199;
+  --color-transparent-dark-700: #111111b2;
+  --color-transparent-dark-800: #111111cc;
+  --color-transparent-dark-900: #111111e5;
+  --color-transparent-dark-950: #111111f2;
+  --color-red-100: #ffdbcc;
+  --color-red-200: #ffb899;
+  --color-red-300: #ff9466;
+  --color-red-400: #ff7033;
+  --color-red-500: #ff4d00;
+  --color-red-600: #cc3d00;
+  --color-red-700: #992e00;
+  --color-red-800: #7f2400;
+  --color-red-900: #661a00;
+
+  /* Border radius */
+  --radius-none: 0px;
+  --radius-sm: 2px;
+  --radius-base: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 12px;
+  --radius-2xl: 16px;
+  --radius-3xl: 24px;
+  --radius-full: 9999px;
+
+  /* Typography */
+  --font-family-sans: "Montserrat", system-ui, sans-serif;
+  --font-size-xs: 10px;
+  --font-weight-thin: 100;
+  --line-height-none: 0px;
+  --letter-spacing-tighter: -0.5px;
+  --letter-spacing-tight: -0.025px;
+  --letter-spacing-normal: 0px;
+  --letter-spacing-wide: 0.025px;
+  --letter-spacing-wider: 0.05px;
+  --letter-spacing-widest: 0.1px;
+  --line-height-sx: 12px;
+  --line-height-sm: 16px;
+  --line-height-normal: 20px;
+  --line-height-lg: 24px;
+  --line-height-xl: 32px;
+  --line-height-2xl: 40px;
+  --line-height-3xl: 54px;
+  --font-weight-extralight: 200;
+  --font-weight-light: 300;
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --font-weight-extrabold: 800;
+  --font-weight-black: 900;
+  --font-size-sm: 12px;
+  --font-size-base: 14px;
+  --font-size-lg: 16px;
+  --font-size-xl: 18px;
+  --font-size-2xl: 20px;
+  --font-size-3xl: 24px;
+  --font-size-4xl: 32px;
+  --font-size-5xl: 44px;
+  --font-family-serif: "Open Sans", system-ui, sans-serif;
+
+  /* Breakpoints */
+  --breakpoint-sm: 360px;
+  --breakpoint-md: 1024px;
+  --breakpoint-lg: 1536px;
+
+  /* Opacity */
+  --opacity-0: 0;
+  --opacity-5: 0.05;
+  --opacity-10: 0.1;
+  --opacity-20: 0.2;
+  --opacity-25: 0.25;
+  --opacity-30: 0.3;
+  --opacity-40: 0.4;
+  --opacity-50: 0.5;
+  --opacity-60: 0.6;
+  --opacity-70: 0.7;
+  --opacity-75: 0.75;
+  --opacity-80: 0.8;
+  --opacity-90: 0.9;
+
+  /* 🔹 Semantic (алиасы на примитивы) */
+  --color-brand-primary: var(--color-purple-600);
+  --color-brand-primary-hover: var(--color-purple-600);
+  --color-brand-primary-active: var(--color-purple-300);
+  --color-additional-divider-neutral: var(--color-purple-100);
+  --color-additional-divider-primary: var(--color-purple-400);
+  --color-brand-primary-bg: var(--color-neutral-0);
+  --color-brand-primary-border: var(--color-purple-600);
+  --color-brand-secondary: var(--color-red-500);
+  --color-brand-secondary-hover: var(--color-red-700);
+  --color-brand-secondary-active: var(--color-red-300);
+  --color-brand-secondary-bg: var(--color-neutral-400);
+  --color-brand-secondary-border: var(--color-red-500);
+  --color-bg-page: var(--color-neutral-0);
+  --color-bg-surface: var(--color-neutral-950);
+  --color-bg-muted: var(--color-transparent-dark-800);
+  --color-bg-subtle: var(--color-transparent-light-100);
+  --color-bg-overlay: var(--color-neutral-700);
+  --color-bg-backdrop: var(--color-transparent-light-400);
+  --color-bg-disabled: var(--color-neutral-100);
+  --color-bg-neutral: var(--color-neutral-300);
+  --color-bg-neutral-200: var(--color-neutral-200);
+  --color-text-primary: var(--color-purple-600);
+  --color-text-secondary: var(--color-purple-400);
+  --color-text-tertiary: var(--color-neutral-0);
+  --color-text-muted: var(--color-transparent-light-400);
+  --color-text-brand: var(--color-transparent-light-400);
+  --color-text-disabled: var(--color-neutral-400);
+  --color-text-success: var(--color-green-dark-600);
+  --color-text-error: var(--color-red-500);
+  --color-text-warning: var(--color-orange-500);
+  --color-text-accent: var(--color-yellow-500);
+  --color-border-default-primary: var(--color-purple-800);
+  --color-border-default-secondary: var(--color-purple-300);
+  --color-border-hover: var(--color-purple-900);
+  --color-border-muted: var(--color-transparent-light-400);
+  --color-border-subtle: var(--color-violet-200);
+  --color-border-focus: var(--color-purple-400);
+  --color-border-error: var(--color-red-500);
+  --color-border-success: var(--color-green-dark-600);
+  --color-border-warning: var(--color-orange-400);
+  --color-status-success: var(--color-green-dark-600);
+  --color-status-success-bg: var(--color-green-light-100);
+  --color-status-success-border: var(--color-green-dark-600);
+  --color-status-error: var(--color-red-500);
+  --color-status-error-bg: var(--color-red-100);
+  --color-status-error-border: var(--color-red-500);
+  --color-status-warning: var(--color-orange-400);
+  --color-status-warning-bg: var(--color-orange-100);
+  --color-status-warning-border: var(--color-orange-500);
+  --color-status-info: var(--color-blue-500);
+  --color-status-info-bg: var(--color-blue-100);
+  --color-status-info-border: var(--color-blue-500);
+  --color-status-success2: var(--color-green-light-600);
+  --space-margin-xs: var(--space-0-5);
+  --space-padding-xs: var(--space-0-5);
+  --space-margin-sm: var(--space-1);
+  --space-margin-md: var(--space-1-5);
+  --space-margin-lg: var(--space-2);
+  --space-margin-xl: var(--space-2-5);
+  --space-margin-2xl: var(--space-3);
+  --space-margin-3xl: var(--space-3-5);
+  --space-margin-4xl: var(--space-4);
+  --space-margin-5xl: var(--space-5);
+  --space-margin-6xl: var(--space-6);
+  --space-margin-7xl: var(--space-8);
+  --space-margin-8xl: var(--space-9);
+  --space-margin-9xl: var(--space-10);
+  --space-margin-10xl: var(--space-16);
+  --space-padding-sm: var(--space-1);
+  --space-padding-md: var(--space-2);
+  --space-padding-l: var(--space-2-5);
+  --space-padding-xl: var(--space-3);
+  --space-padding-2xl: var(--space-3-5);
+  --space-padding-3xl: var(--space-4);
+  --space-padding-4xl: var(--space-5);
+  --space-padding-5xl: var(--space-6);
+  --space-padding-6xl: var(--space-8);
+  --space-padding-7xl: var(--space-9);
+  --space-padding-8xl: var(--space-10);
+  --space-padding-9xl: var(--space-12);
+  --space-padding-10xl: var(--space-16);
+  --space-padding-11xl: var(--space-24);
+  --color-brand-secondary-bg2: var(--color-neutral-100);
+
+  /* Text styles → shorthand для `font:` + трекинг */
+  --text-heading-3xl: var(--font-weight-bold) var(--font-size-5xl)/var(--line-height-3xl) var(--font-family-sans);
+  --text-heading-3xl-tracking: var(--letter-spacing-normal);
+  --text-heading-2xl: var(--font-weight-bold) var(--font-size-4xl)/var(--line-height-2xl) var(--font-family-sans);
+  --text-heading-2xl-tracking: var(--letter-spacing-normal);
+  --text-heading-xl: var(--font-weight-bold) var(--font-size-3xl)/var(--line-height-xl) var(--font-family-sans);
+  --text-heading-xl-tracking: var(--letter-spacing-wide);
+  --text-heading-lg: var(--font-weight-normal) var(--font-size-3xl)/var(--line-height-xl) var(--font-family-sans);
+  --text-heading-lg-tracking: var(--letter-spacing-normal);
+  --text-heading-md: var(--font-weight-bold) var(--font-size-2xl)/var(--line-height-lg) var(--font-family-sans);
+  --text-heading-md-tracking: var(--letter-spacing-normal);
+  --text-uppercase-heading-md: var(--font-weight-bold) var(--font-size-2xl)/var(--line-height-lg) var(--font-family-sans);
+  --text-uppercase-heading-md-tracking: var(--letter-spacing-normal);
+  --text-heading-sm: var(--font-weight-normal) var(--font-size-2xl)/var(--line-height-lg) var(--font-family-sans);
+  --text-heading-sm-tracking: var(--letter-spacing-normal);
+  --text-heading-xs: var(--font-weight-bold) var(--font-size-xl)/var(--line-height-lg) var(--font-family-sans);
+  --text-heading-xs-tracking: var(--letter-spacing-normal);
+  --text-body-lg: var(--font-weight-bold) var(--font-size-lg)/var(--line-height-lg) var(--font-family-sans);
+  --text-body-lg-tracking: var(--letter-spacing-normal);
+  --text-uppercase-body-lg: var(--font-weight-bold) var(--font-size-lg)/var(--line-height-lg) var(--font-family-sans);
+  --text-uppercase-body-lg-tracking: var(--letter-spacing-normal);
+  --text-body: var(--font-weight-normal) var(--font-size-lg)/var(--line-height-lg) var(--font-family-sans);
+  --text-body-tracking: var(--letter-spacing-normal);
+  --text-body-md: var(--font-weight-bold) var(--font-size-base)/var(--line-height-normal) var(--font-family-sans);
+  --text-body-md-tracking: var(--letter-spacing-normal);
+  --text-uppercase-body-md: var(--font-weight-bold) var(--font-size-base)/var(--line-height-normal) var(--font-family-sans);
+  --text-uppercase-body-md-tracking: var(--letter-spacing-normal);
+  --text-body-sm: var(--font-weight-normal) var(--font-size-base)/var(--line-height-normal) var(--font-family-sans);
+  --text-body-sm-tracking: var(--letter-spacing-normal);
+  --text-uppercase-body-sm: var(--font-weight-normal) var(--font-size-base)/var(--line-height-normal) var(--font-family-serif);
+  --text-uppercase-body-sm-tracking: var(--letter-spacing-normal);
+  --text-body-xs: var(--font-weight-bold) var(--font-size-sm)/var(--line-height-sm) var(--font-family-sans);
+  --text-body-xs-tracking: var(--letter-spacing-normal);
+  --text-uppercase-body-xs: var(--font-weight-bold) var(--font-size-sm)/var(--line-height-sm) var(--font-family-sans);
+  --text-uppercase-body-xs-tracking: var(--letter-spacing-normal);
+  --text-caption-lg: var(--font-weight-normal) var(--font-size-sm)/var(--line-height-sm) var(--font-family-sans);
+  --text-caption-lg-tracking: var(--letter-spacing-normal);
+  --text-caption-md: var(--font-weight-bold) var(--font-size-xs)/var(--line-height-sx) var(--font-family-sans);
+  --text-caption-md-tracking: var(--letter-spacing-normal);
+  --text-caption-sm: var(--font-weight-normal) var(--font-size-xs)/var(--line-height-sx) var(--font-family-sans);
+  --text-caption-sm-tracking: var(--letter-spacing-normal);
+
+  /* Paint styles (градиенты) */
+  --gradient-brand-primary: linear-gradient(133deg, #2b012c 0%, #412641 100%);
+  --gradient-brand-secondary: linear-gradient(133deg, #cc2b5e 0%, #753a88 100%);
+  --gradient-bg-subtle: linear-gradient(180deg, #e9e5ff 0%, #ffffff 57.4%, #ffffff 100%);
+  --gradient-bg-outline: linear-gradient(180deg, #dcc8dc99 0%, #ffdbff26 100%);
+  --gradient-bg-outline-secondary: linear-gradient(135deg, #dcc8dc 0%, #ffdbff00 99.7%);
+  --gradient-1: linear-gradient(133deg, #654ea3 0%, #eaafc8 100%);
+  --gradient-2: linear-gradient(207deg, #ab60be 0%, #79587a 81.3%);
+  --gradient-3: linear-gradient(133deg, #ee9ae5 0%, #5961f9 100%);
+  --gradient-4: linear-gradient(133deg, #a770ef 0%, #cf8bf3 50%, #fdb99b 100%);
+  --gradient-5: linear-gradient(133deg, #8133ff 0%, #4300ae 100%);
+  --gradient-6: linear-gradient(133deg, #ff4d00 2%, #ffcd4b 98.4%);
+  --gradient-7: linear-gradient(133deg, #ff4d00 2%, #9d7aff 98%);
+  --gradient-8: linear-gradient(211deg, #ff91e0 0%, #eb7a71 100%);
+  --gradient-9: linear-gradient(133deg, #d4fc79 0%, #96e6a1 100%), linear-gradient(#d9d9d9, #d9d9d9);
+  --gradient-10: linear-gradient(133deg, #5c24fc 2%, #9d7aff 98.4%);
+  --gradient-11: linear-gradient(0deg, #3b43d1 16.6%, #8c54ff 100%);
+  --gradient-12: linear-gradient(133deg, #2948ff 0%, #668cff 100%);
+  --gradient-13: linear-gradient(133deg, #ffad33 2.8%, #fff388 98%);
+  --gradient-14: linear-gradient(180deg, #370038 0%, #37003800 100%);
+  --gradient-15: linear-gradient(133deg, #ffffff33 0%, #ffffff00 100%);
+  --gradient-16: linear-gradient(133deg, #eeecf9 0%, #fcfbfe 100%);
+  --gradient-17: linear-gradient(133deg, #d5ccff 0%, #ffffff 100%);
+  --gradient-18: linear-gradient(133deg, #dcc8dc 0%, #ffdbff00 100%);
+  --gradient-19: linear-gradient(133deg, #d4ccff 0%, #ffffff 100%);
+
+  /* Effect styles */
+  --blur-focus: blur(16px);
+  --shadow-grey-focus-lg: inset 0px 0px 30px 0px #0000001a;
+  --shadow-grey-focus-md: inset 0px 0px 20px 0px #0000001a;
+  --shadow-grey-focus-sm: inset 0px 0px 16px 0px #0000001a;
+  --shadow-violet-focus-lg: inset 0px 0px 30px 0px #4d047233;
+  --shadow-violet-focus-md: inset 0px 0px 20px 0px #4d04721a;
+  --shadow-violet-focus-sm: inset 0px 0px 16px 0px #4d047233;
+  --shadow-outline-focus-sx: 0px 0px 15px 0px #00000026, 0px 2px 6px 0px #0000000f;
+  --shadow-outline-focus-sm: -2px 6px 8px 0px #00000014;
+  --shadow-outline-focus-md: 0px 0px 15px 0px #0000008c;
+  --shadow-outline-focus-lg: 0px 4px 40px 0px #0000008c;
+
+  /* ⚠ Внешние эффекты: используются компонентами, но живут не в этой библиотеке */
+  --shadow-button: 0px 0px 15px 0px #00000026, 0px 2px 6px 0px #0000000f; /* Figma: Shadow out/button */
+  --shadow-button-hover: 0px 0px 20px 0px #0000001a, 0px 2px 6px 0px #0000001a; /* Figma: Shadow out/button hover */
+}
+
+/* Утилитарные классы текстовых стилей */
+.text-heading-3xl { font: var(--text-heading-3xl); letter-spacing: var(--text-heading-3xl-tracking); }
+.text-heading-2xl { font: var(--text-heading-2xl); letter-spacing: var(--text-heading-2xl-tracking); }
+.text-heading-xl { font: var(--text-heading-xl); letter-spacing: var(--text-heading-xl-tracking); }
+.text-heading-lg { font: var(--text-heading-lg); letter-spacing: var(--text-heading-lg-tracking); }
+.text-heading-md { font: var(--text-heading-md); letter-spacing: var(--text-heading-md-tracking); }
+.text-uppercase-heading-md { font: var(--text-uppercase-heading-md); letter-spacing: var(--text-uppercase-heading-md-tracking); text-transform: uppercase; }
+.text-heading-sm { font: var(--text-heading-sm); letter-spacing: var(--text-heading-sm-tracking); }
+.text-heading-xs { font: var(--text-heading-xs); letter-spacing: var(--text-heading-xs-tracking); }
+.text-body-lg { font: var(--text-body-lg); letter-spacing: var(--text-body-lg-tracking); }
+.text-uppercase-body-lg { font: var(--text-uppercase-body-lg); letter-spacing: var(--text-uppercase-body-lg-tracking); text-transform: uppercase; }
+.text-body { font: var(--text-body); letter-spacing: var(--text-body-tracking); }
+.text-body-md { font: var(--text-body-md); letter-spacing: var(--text-body-md-tracking); }
+.text-uppercase-body-md { font: var(--text-uppercase-body-md); letter-spacing: var(--text-uppercase-body-md-tracking); text-transform: uppercase; }
+.text-body-sm { font: var(--text-body-sm); letter-spacing: var(--text-body-sm-tracking); }
+.text-uppercase-body-sm { font: var(--text-uppercase-body-sm); letter-spacing: var(--text-uppercase-body-sm-tracking); text-transform: uppercase; }
+.text-body-xs { font: var(--text-body-xs); letter-spacing: var(--text-body-xs-tracking); }
+.text-uppercase-body-xs { font: var(--text-uppercase-body-xs); letter-spacing: var(--text-uppercase-body-xs-tracking); text-transform: uppercase; }
+.text-caption-lg { font: var(--text-caption-lg); letter-spacing: var(--text-caption-lg-tracking); }
+.text-caption-md { font: var(--text-caption-md); letter-spacing: var(--text-caption-md-tracking); }
+.text-caption-sm { font: var(--text-caption-sm); letter-spacing: var(--text-caption-sm-tracking); }

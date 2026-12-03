@@ -1,0 +1,56 @@
+/* Figma: Dropdown (128:5273). Closed 280×40, Open — список 280×240, r16, пункты 48px. */
+.root { position: relative; display: flex; flex-direction: column; gap: var(--space-1); box-sizing: border-box; max-width: 100%; }
+.label { font: var(--text-caption-sm); color: var(--color-text-secondary); }
+.trigger {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  height: 24px;
+  border-bottom: 1px solid var(--color-brand-primary-hover);
+  cursor: pointer;
+  outline: 0;
+}
+.trigger:focus-visible { box-shadow: 0 1px 0 0 var(--color-brand-primary); }
+.value, .placeholder { flex: 1; min-width: 0; font: var(--text-body-sm); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.value { color: var(--color-brand-primary); }
+.placeholder { color: var(--color-text-secondary); }
+.chevron { color: var(--color-brand-primary-active); transition: transform 0.15s ease; }
+.open .trigger { border-bottom-color: var(--color-brand-primary); }
+.open .chevron { transform: rotate(180deg); color: var(--color-brand-primary); }
+.list {
+  position: absolute;
+  top: calc(100% + var(--space-2));
+  left: 0;
+  right: 0;
+  z-index: 10;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  max-height: 240px;
+  overflow: auto;
+  border: 1px solid var(--color-brand-primary);
+  border-radius: var(--radius-2xl);
+  background: var(--color-brand-primary-bg);
+}
+.option {
+  display: flex;
+  align-items: center;
+  min-height: 48px;
+  box-sizing: border-box;
+  padding: var(--space-1) var(--space-padding-l);
+  border-bottom: 1px solid var(--color-brand-primary);
+  font: var(--text-body-sm);
+  color: var(--color-text-primary);
+  cursor: pointer;
+}
+.option:last-child { border-bottom: 0; }
+/* ⚠ Hover/Pressed пункта списка не сняты из Figma детально — подсветка через --color-bg-disabled */
+.active { background: var(--color-bg-disabled); }
+.option[aria-selected='true'] { font: var(--text-body-md); }
+.option[aria-disabled='true'] { color: var(--color-text-disabled); cursor: not-allowed; }
+.helper { font: var(--text-caption-lg); color: var(--color-text-secondary); }
+.error .trigger { border-bottom-color: var(--color-brand-secondary-border); }
+.error .helper { color: var(--color-text-error); }
+.disabled .trigger { cursor: not-allowed; border-bottom-color: var(--color-brand-secondary-bg); }
+.disabled .label, .disabled .value, .disabled .placeholder { color: var(--color-text-disabled); }
+.disabled .chevron { color: var(--color-brand-secondary-bg); }

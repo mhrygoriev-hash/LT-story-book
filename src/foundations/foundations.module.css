@@ -1,0 +1,38 @@
+.ramp { display: grid; grid-template-columns: repeat(auto-fill, minmax(84px, 1fr)); gap: var(--space-2); }
+.chip { display: flex; flex-direction: column; gap: var(--space-1-5); min-width: 0; }
+.chipSwatch { height: 56px; border-radius: var(--radius-xl); box-shadow: inset 0 0 0 1px var(--color-transparent-dark-50); }
+.checker {
+  background-color: var(--color-neutral-0);
+  background-image: conic-gradient(var(--color-neutral-200) 25%, transparent 0 50%, var(--color-neutral-200) 0 75%, transparent 0);
+  background-size: 12px 12px;
+}
+.chipName { font: var(--font-weight-semibold) var(--font-size-xs) / var(--line-height-sx) var(--font-family-sans); color: var(--color-neutral-700); }
+.chipValue { font: var(--font-weight-normal) var(--font-size-xs) / var(--line-height-sx) var(--font-family-sans); color: var(--color-neutral-500); text-transform: uppercase; }
+.paletteTitle { margin: 0 0 var(--space-2); font: var(--font-weight-medium) var(--font-size-sm) / var(--line-height-sm) var(--font-family-sans); color: var(--color-neutral-600); text-transform: capitalize; }
+.token { display: flex; gap: var(--space-3); align-items: center; }
+.tokenSwatch { width: 40px; height: 40px; border-radius: var(--radius-full); flex-shrink: 0; box-shadow: inset 0 0 0 1px var(--color-transparent-dark-100); }
+.tokenText { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.tokenName { font: var(--font-weight-semibold) var(--font-size-sm) / var(--line-height-sm) var(--font-family-sans); color: var(--color-brand-primary); overflow-wrap: anywhere; }
+.tokenMeta { font: var(--font-weight-normal) var(--font-size-xs) / var(--line-height-sx) var(--font-family-sans); color: var(--color-neutral-500); }
+
+.typeRow { display: grid; grid-template-columns: minmax(0, 1fr) 220px; gap: var(--space-6); align-items: center; }
+.typeSample { color: var(--color-brand-primary); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.typeSpec { display: grid; gap: 2px; font: var(--font-weight-normal) var(--font-size-xs) / var(--line-height-sm) var(--font-family-sans); color: var(--color-neutral-500); }
+.typeSpec b { font-weight: var(--font-weight-semibold); color: var(--color-brand-primary); }
+
+.spaceRow { display: grid; grid-template-columns: 150px 56px minmax(0, 1fr); gap: var(--space-4); align-items: center; padding: var(--space-1-5) 0; }
+.spaceBar { height: 12px; border-radius: var(--radius-sm); background: var(--gradient-3); }
+.mono { font: var(--font-weight-medium) var(--font-size-sm) / var(--line-height-sm) var(--font-family-sans); color: var(--color-brand-primary); }
+.muted { font: var(--font-weight-normal) var(--font-size-sm) / var(--line-height-sm) var(--font-family-sans); color: var(--color-neutral-500); }
+.radiusBox { width: 72px; height: 72px; background: var(--gradient-17); border: 1px solid var(--color-violet-200); margin-bottom: var(--space-3); }
+
+.gradientSwatch { height: 96px; border-radius: var(--radius-xl); margin-bottom: var(--space-3); box-shadow: inset 0 0 0 1px var(--color-transparent-dark-50); }
+.shadowStage { display: grid; place-items: center; height: 120px; margin-bottom: var(--space-3); border-radius: var(--radius-xl); background: var(--color-neutral-100); }
+.shadowCard { width: 96px; height: 64px; border-radius: var(--radius-xl); background: var(--color-neutral-0); }
+.blurStage { position: relative; height: 120px; margin-bottom: var(--space-3); border-radius: var(--radius-xl); overflow: hidden; background: var(--gradient-4); }
+.blurStage::before { content: ''; position: absolute; width: 60px; height: 60px; left: 20%; top: 20%; border-radius: 50%; background: var(--color-blue-500); }
+.blurGlass { position: absolute; inset: 24px 24px 24px 40%; border-radius: var(--radius-xl); background: var(--color-transparent-light-300); }
+.flag { display: inline-block; margin-top: var(--space-2); padding: 2px var(--space-2); border-radius: var(--radius-full); background: var(--color-status-warning-bg); color: var(--color-orange-700); font: var(--font-weight-semibold) var(--font-size-xs) / var(--line-height-sx) var(--font-family-sans); }
+
+.iconTile { display: flex; flex-direction: column; align-items: center; gap: var(--space-3); padding: var(--space-2) 0; color: var(--color-brand-primary); text-align: center; }
+@media (max-width: 720px) { .typeRow { grid-template-columns: 1fr; gap: var(--space-2); } .spaceRow { grid-template-columns: 120px 48px 1fr; } }

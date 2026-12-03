@@ -1,0 +1,79 @@
+/* Figma: Button (26:2135). Все значения — токены ДС, отклонения отмечены ⚠. */
+.root {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  border: 1px solid transparent;
+  border-radius: var(--radius-3xl);
+  cursor: pointer;
+  white-space: nowrap;
+  text-decoration: none;
+  transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+}
+.root:focus-visible { outline: 2px solid var(--color-border-focus); outline-offset: 2px; }
+.label { display: inline-block; }
+.icon { display: inline-flex; width: 24px; height: 24px; flex-shrink: 0; }
+.icon > svg { width: 100%; height: 100%; }
+.fullWidth { width: 100%; }
+
+/* Размеры. Figma: S 32 · 8/16 · Body/Bold/12h16; M 40 · 10/20 · Body/Bold/14h20; L 48 · 12/24 · --text-uppercase-body-lg */
+.s { height: 32px; padding: 0 var(--space-padding-3xl); font: var(--text-body-xs); }
+.s .icon { width: 20px; height: 20px; }
+.m { height: 40px; padding: 0 var(--space-padding-4xl); font: var(--text-body-md); }
+.l { height: 48px; padding: 0 var(--space-padding-5xl); font: var(--text-uppercase-body-lg); text-transform: uppercase; }
+.iconOnly { padding: 0; aspect-ratio: 1; }
+.iconOnly.s { width: 32px; } .iconOnly.m { width: 40px; } .iconOnly.l { width: 48px; }
+
+/* ---------- Fill ---------- */
+.main { background: var(--gradient-brand-primary); color: var(--color-text-tertiary); }
+.main:hover:not(:disabled) { background: var(--color-brand-primary-hover); }
+.main:active:not(:disabled) { background: var(--color-brand-primary); }
+
+.mainLight { background: var(--color-brand-primary-active); color: var(--color-brand-primary-bg); }
+.mainLight:hover:not(:disabled), .mainLight:active:not(:disabled) { background: var(--color-brand-primary); }
+
+/* ⚠ hover/pressed у Pink, Gold, Purple, Blue в Figma захардкожены hex — здесь привязаны к совпадающим примитивам */
+.pink { background: var(--gradient-brand-secondary); color: var(--color-text-tertiary); }
+.pink:hover:not(:disabled) { background: var(--color-pink-500); }
+.pink:active:not(:disabled) { background: var(--color-pink-600); }
+
+.gold { background: var(--gradient-6); color: var(--color-brand-primary-bg); }
+.gold:hover:not(:disabled) { background: var(--color-orange-500); }
+.gold:active:not(:disabled) { background: var(--color-red-400); }
+
+.purple { background: var(--gradient-10); color: var(--color-brand-primary-bg); }
+.purple:hover:not(:disabled) { background: var(--color-violet-500); }
+.purple:active:not(:disabled) { background: var(--color-violet-600); }
+
+.blue { background: var(--gradient-12); color: var(--color-brand-primary-bg); }
+.blue:hover:not(:disabled) { background: var(--color-blue-300); }
+.blue:active:not(:disabled) { background: var(--color-status-info-border); }
+
+.darkGrey { background: color-mix(in srgb, var(--color-bg-muted) 80%, transparent); color: var(--color-brand-primary-bg); }
+.darkGrey:hover:not(:disabled) { background: var(--color-bg-overlay); }
+
+.whiteFull { background: var(--color-brand-primary-bg); color: var(--color-brand-primary); box-shadow: var(--shadow-button); }
+.whiteFull:hover:not(:disabled) { background: var(--gradient-bg-subtle); }
+.whiteFull:active:not(:disabled) { background: var(--color-brand-primary-bg); }
+
+/* ---------- Stroke ---------- */
+.whiteBorder { background: var(--color-brand-primary-bg); border-color: var(--color-brand-primary-active); color: var(--color-brand-primary); }
+.whiteBorder:hover:not(:disabled) { border-color: var(--color-text-secondary); }
+.whiteBorder:active:not(:disabled) { border-color: var(--color-brand-primary-active); color: var(--color-text-secondary); }
+
+.borderWhite { background: transparent; border-color: var(--color-brand-primary-bg); color: var(--color-brand-primary-bg); }
+.borderWhite:hover:not(:disabled), .borderWhite:active:not(:disabled) { background: var(--color-brand-primary-bg); color: var(--color-brand-primary); }
+
+.whiteOpacity { background: var(--gradient-15); border-color: var(--color-bg-disabled); color: var(--color-text-tertiary); }
+.whiteOpacity:hover:not(:disabled) {
+  background: color-mix(in srgb, var(--color-bg-backdrop) 40%, transparent);
+  border-color: color-mix(in srgb, var(--color-border-muted) 40%, transparent);
+}
+.whiteOpacity:active:not(:disabled) { background: var(--gradient-bg-outline-secondary); }
+
+/* ---------- Disabled (Figma: State=disable) ---------- */
+.root:disabled { cursor: not-allowed; background: var(--color-bg-disabled); color: var(--color-brand-secondary-bg); border-color: transparent; box-shadow: none; }
+.whiteBorder:disabled { background: transparent; border-color: var(--color-brand-secondary-bg); }
+.whiteOpacity:disabled { background: transparent; border-color: var(--color-brand-secondary-bg); color: color-mix(in srgb, var(--color-text-muted) 40%, transparent); }

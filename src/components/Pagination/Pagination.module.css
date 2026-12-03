@@ -1,0 +1,35 @@
+/* Figma: 516×40, белый фон, обводка Opacity-White/White-30% (внешний стиль) → --color-transparent-light-300, r24, padding 4 */
+.root {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  width: 516px;
+  max-width: 100%;
+  height: 40px;
+  padding: var(--space-1);
+  border: 1px solid var(--color-transparent-light-300);
+  border-radius: var(--radius-3xl);
+  background: var(--color-brand-primary-bg);
+}
+.pages { display: flex; align-items: center; gap: var(--space-1); margin: 0; padding: 0; list-style: none; }
+.page, .gap {
+  display: inline-grid;
+  place-items: center;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 var(--space-1);
+  box-sizing: border-box;
+  border: 0;
+  border-radius: var(--radius-xl);
+  background: none;
+  font: var(--text-body-xs);
+  color: var(--color-text-secondary);
+}
+.page { cursor: pointer; }
+.page:hover:not(:disabled):not(.current) { color: var(--color-text-primary); }
+.page:focus-visible { outline: 2px solid var(--color-border-focus); outline-offset: 1px; }
+.current { background: var(--color-brand-primary); color: var(--color-text-tertiary); }
+.disabled .page, .disabled .gap { color: var(--color-text-disabled); cursor: not-allowed; }
+.disabled .current { background: var(--color-bg-disabled); }

@@ -1,0 +1,25 @@
+/* Figma: Checkbox & RadioButton — иконка 24 + текст --text-body-sm, gap 4. Цвет иконки и текста общий. */
+.root {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  cursor: pointer;
+  color: var(--color-brand-primary-active);
+  font: var(--text-body-sm);
+  position: relative;
+}
+.input { position: absolute; opacity: 0; width: 24px; height: 24px; margin: 0; cursor: inherit; }
+.box { position: relative; width: 24px; height: 24px; flex-shrink: 0; border-radius: var(--radius-md); }
+.box svg { position: absolute; inset: 0; }
+.on, .ind { display: none; }
+.input:checked ~ .box .off { display: none; }
+.input:checked ~ .box .on { display: block; }
+.mixed .box .off, .mixed .box .on { display: none !important; }
+.mixed .box .ind { display: block; }
+.label { color: inherit; }
+
+/* hover / selected → --color-brand-primary */
+.root:hover, .root:has(.input:checked), .mixed { color: var(--color-brand-primary); }
+.input:focus-visible ~ .box { outline: 2px solid var(--color-border-focus); outline-offset: 1px; }
+.invalid, .invalid:hover { color: var(--color-brand-secondary); }
+.disabled, .disabled:hover { color: var(--color-brand-secondary-bg); cursor: not-allowed; }

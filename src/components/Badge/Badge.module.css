@@ -1,0 +1,16 @@
+/* Figma: 24px, r30 (⚠ нет токена → --radius-full), паддинги 4/12, текст Uppercase/12h16 (внешний) → --text-uppercase-body-xs */
+.root {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1-5);
+  height: 24px;
+  box-sizing: border-box;
+  padding: var(--space-1) var(--space-3);
+  border-radius: var(--radius-full);
+  font: var(--text-uppercase-body-xs);
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.warning { background: var(--color-status-warning-bg); color: var(--color-status-warning-border); }
+.success { background: var(--color-status-success-bg); color: var(--color-status-success); }
+.error { background: var(--color-status-error-bg); color: var(--color-status-error); }

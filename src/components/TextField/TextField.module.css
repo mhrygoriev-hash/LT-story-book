@@ -1,0 +1,68 @@
+/* Figma: Inputs (40:775) — поле с нижней линией, 280×56 */
+.root { display: flex; align-items: flex-end; gap: var(--space-4); box-sizing: border-box; max-width: 100%; }
+.leading { display: inline-flex; flex-shrink: 0; padding-bottom: var(--space-4); }
+.body { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: var(--space-padding-xs); }
+.label { font: var(--text-caption-sm); color: var(--color-text-secondary); transition: color 0.15s ease; }
+.control {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  min-height: 24px;
+  border-bottom: 1px solid var(--color-border-default-primary);
+  transition: border-color 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+}
+.input {
+  flex: 1;
+  min-width: 0;
+  height: 24px;
+  padding: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  font: var(--text-body-sm);
+  color: var(--color-text-primary);
+}
+.input::placeholder { color: var(--color-text-secondary); opacity: 1; }
+.country, .iconButton {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--color-brand-primary-active);
+  cursor: pointer;
+}
+.iconButton { color: var(--color-brand-primary); }
+.country:focus-visible, .iconButton:focus-visible { outline: 2px solid var(--color-border-focus); outline-offset: 2px; border-radius: var(--radius-base); }
+.flag { width: 20px; height: 20px; display: inline-grid; place-items: center; font-size: 16px; line-height: 1; }
+.code { font: var(--text-body-sm); color: var(--color-text-primary); }
+/* ⚠ Figma: Body/Regular/14h24 из внешней библиотеки → ближайший локальный стиль */
+.currency { width: 24px; text-align: center; font: var(--text-body-sm); color: var(--color-brand-primary); }
+.helper {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-2);
+  min-height: 16px;
+  font: var(--text-caption-lg);
+  color: var(--color-text-secondary);
+}
+.helperAction { text-decoration: underline; }
+.helperAction :is(a, button) { color: inherit; font: inherit; background: none; border: 0; padding: 0; cursor: pointer; text-decoration: inherit; }
+
+/* Hover / Focus (Figma: State=Hover / Focus). Фокус дополнительно утолщает линию — для видимого focus-состояния. */
+.root:not(.disabled) .control:hover { border-bottom-color: var(--color-border-hover); }
+.root:not(.disabled):hover .label, .root:focus-within .label { color: var(--color-text-primary); }
+.root:focus-within .control { border-bottom-color: var(--color-brand-primary); box-shadow: 0 1px 0 0 var(--color-brand-primary); }
+
+/* Status */
+.error .control, .error:focus-within .control { border-bottom-color: var(--color-brand-secondary-border); box-shadow: none; }
+.error .helper { color: var(--color-text-error); }
+.success .control { border-bottom-color: var(--color-status-success); background: var(--color-border-muted); }
+.success .helper { color: var(--color-text-success); }
+
+/* Disabled (Figma: State=Dissabled, Status=… disabled) */
+.disabled .label, .disabled .input, .disabled .code, .disabled .input::placeholder { color: var(--color-text-disabled); }
+.disabled .currency, .disabled .country, .disabled .iconButton { color: var(--color-brand-secondary-bg); cursor: not-allowed; }
+.disabled.default .control { border-bottom-color: var(--color-brand-secondary-bg); }
+.disabled .input { cursor: not-allowed; }

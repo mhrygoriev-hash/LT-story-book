@@ -1,0 +1,36 @@
+.root { display: flex; flex-direction: column; max-width: 100%; }
+.list { display: flex; overflow-x: auto; scrollbar-width: none; }
+.tab {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 52px;
+  padding: var(--space-padding-3xl) var(--space-4);
+  border: 0;
+  border-radius: var(--radius-2xl) var(--radius-2xl) 0 0;
+  background: transparent;
+  color: var(--color-text-primary);
+  /* Figma: неактивная — --text-uppercase-body-sm (⚠ в ДС он на Open Sans), активная — --text-uppercase-body-md */
+  font: var(--text-uppercase-body-sm);
+  text-transform: uppercase;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background 0.15s ease;
+}
+.text { min-width: 240px; }
+.icon { min-width: 110px; }
+.tab:hover:not(:disabled):not(.selected) { background: color-mix(in srgb, var(--color-brand-primary-bg) 50%, transparent); }
+.selected { background: var(--color-brand-primary-bg); font: var(--text-uppercase-body-md); }
+.tab:focus-visible { outline: 2px solid var(--color-border-focus); outline-offset: -2px; }
+.tab:disabled { color: var(--color-text-disabled); cursor: not-allowed; }
+.icon > span[aria-hidden] { display: inline-flex; width: 24px; height: 24px; }
+.panel {
+  padding: var(--space-6);
+  background: var(--color-brand-primary-bg);
+  border-radius: 0 var(--radius-2xl) var(--radius-2xl) var(--radius-2xl);
+  font: var(--text-body-sm);
+  color: var(--color-text-primary);
+  outline: 0;
+}
+.panel:focus-visible { box-shadow: inset 0 0 0 2px var(--color-border-focus); }
+.srOnly { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }

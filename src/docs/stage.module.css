@@ -1,0 +1,23 @@
+.stage {
+  box-sizing: border-box;
+  min-height: 100vh;
+  padding: var(--space-12);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-6);
+}
+.inDocs {
+  min-height: 180px;
+  padding: var(--space-10) var(--space-8);
+}
+.atrium {
+  background:
+    radial-gradient(60% 80% at 100% 0%, var(--color-neutral-0) 0%, transparent 70%),
+    radial-gradient(50% 70% at 0% 100%, var(--color-neutral-0) 0%, transparent 70%),
+    var(--color-neutral-100);
+}
+.white { background: var(--color-neutral-0); }
+.dark { background: var(--color-bg-surface); }
+.brand { background: var(--gradient-brand-primary); }

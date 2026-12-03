@@ -1,0 +1,8 @@
+.root { display: inline-flex; align-items: center; gap: var(--space-2); font: var(--text-uppercase-body-xs); text-transform: uppercase; }
+.root svg { flex-shrink: 0; }
+.rejected { color: var(--color-text-error); }
+.review { color: var(--color-text-warning); }
+.verified { color: var(--color-text-success); }
+/* ⚠ В Figma текст «additional info» окрашен токеном границы --color-border-subtle (контраст на белом ≈1.5:1) */
+.additional_info { color: var(--color-border-subtle); }
+.expired { color: var(--color-text-secondary); }

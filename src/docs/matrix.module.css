@@ -1,0 +1,6 @@
+.wrap { max-width: 100%; overflow-x: auto; }
+.table { border-collapse: separate; border-spacing: var(--space-4) var(--space-3); }
+.table th { font: var(--font-weight-medium) var(--font-size-xs) / var(--line-height-sm) var(--font-family-sans); color: var(--color-neutral-500); text-align: left; white-space: nowrap; }
+.table thead th { padding-bottom: var(--space-1); }
+.table td { vertical-align: middle; }
+.dark th { color: var(--color-neutral-400); }

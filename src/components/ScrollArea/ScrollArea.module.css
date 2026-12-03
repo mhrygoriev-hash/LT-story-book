@@ -1,0 +1,14 @@
+.root {
+  --thumb: var(--color-brand-primary-active);
+  --track: var(--color-brand-secondary-bg);
+  overflow: auto;
+  scrollbar-color: var(--thumb) var(--track);
+  outline: 0;
+}
+.root:focus-visible { box-shadow: 0 0 0 2px var(--color-border-focus); border-radius: var(--radius-lg); }
+.light { --thumb: var(--color-brand-primary-bg); --track: color-mix(in srgb, var(--color-bg-backdrop) 40%, transparent); }
+.thin { scrollbar-width: thin; }
+.root::-webkit-scrollbar { width: 6px; height: 6px; }
+.thin::-webkit-scrollbar { width: 4px; height: 4px; }
+.root::-webkit-scrollbar-track { background: var(--track); border-radius: var(--radius-lg); }
+.root::-webkit-scrollbar-thumb { background: var(--thumb); border-radius: var(--radius-lg); }

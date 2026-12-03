@@ -1,0 +1,23 @@
+.root { position: relative; display: inline-flex; padding-bottom: 0; text-decoration: none; cursor: pointer; font-family: var(--font-family-sans); }
+.root::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: currentColor; transition: opacity 0.15s ease; }
+.root:hover::after { opacity: 0; }
+.root:focus-visible { outline: 2px solid var(--color-border-focus); outline-offset: 2px; border-radius: var(--radius-sm); }
+
+.s { font-size: var(--font-size-sm); line-height: var(--line-height-sm); }
+.m { font-size: var(--font-size-base); line-height: var(--line-height-normal); }
+.l { font-size: var(--font-size-lg); line-height: var(--line-height-lg); }
+.regular { font-weight: var(--font-weight-normal); }
+.semibold { font-weight: var(--font-weight-semibold); }
+.bold { font-weight: var(--font-weight-bold); }
+
+.main { color: var(--color-text-primary); }
+.orange { color: var(--color-brand-secondary-border); }
+.white { color: var(--color-text-tertiary); }
+.white:active { color: var(--color-text-primary); }
+.gradient .text { background: var(--gradient-brand-secondary); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.gradient::after { background: var(--gradient-brand-secondary); }
+
+/* Figma: State=Disable → --color-text-secondary (у белой ссылки) */
+.disabled { cursor: not-allowed; color: var(--color-text-secondary); }
+.disabled .text { background: none; color: var(--color-text-secondary); }
+.disabled::after { background: var(--color-text-secondary); opacity: 1 !important; }

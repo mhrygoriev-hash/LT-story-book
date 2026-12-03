@@ -1,0 +1,18 @@
+.root { display: grid; grid-template-columns: 56px minmax(0, auto) 56px; justify-content: space-between; align-items: start; width: 100%; min-height: 56px; }
+.slot { display: grid; place-items: center; width: 56px; height: 56px; }
+.title {
+  margin: 0;
+  padding: var(--space-padding-3xl) var(--space-padding-5xl);
+  border-radius: 0 0 var(--radius-2xl) var(--radius-2xl);
+  font: var(--text-heading-xs);
+  color: var(--color-text-tertiary);
+  text-align: center;
+  white-space: pre-line;
+}
+.primary .title { background: var(--gradient-brand-secondary); }
+.secondary .title { background: var(--gradient-6); }
+.tertiary .title { background: var(--gradient-9); color: var(--color-text-primary); }
+.neutral .title { background: var(--color-brand-primary-bg); color: var(--color-brand-primary); border-radius: 0 0 var(--radius-3xl) var(--radius-3xl); }
+.close { display: inline-grid; place-items: center; width: 32px; height: 32px; padding: 0; border: 0; border-radius: var(--radius-full); background: none; color: var(--color-text-primary); cursor: pointer; }
+.close:hover { background: var(--color-transparent-dark-50); }
+.close:focus-visible { outline: 2px solid var(--color-border-focus); outline-offset: 1px; }
